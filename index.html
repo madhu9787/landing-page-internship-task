@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEase Landing Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="script.js" defer></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow-md p-4 flex justify-between items-center">
+    <a href="#" class="text-2xl font-bold text-blue-600">ShopEase</a>
+    <button id="menuBtn" class="sm:hidden px-2 py-1 border rounded">Menu</button>
+    <ul id="navMenu" class="hidden sm:flex space-x-6">
+      <li><a href="#products" class="hover:text-blue-500 font-semibold">Products</a></li>
+      <li><a href="#contact" class="hover:text-blue-500 font-semibold">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="text-center py-20 bg-gradient-to-r from-blue-600 to-indigo-600 text-white">
+    <h1 class="text-5xl font-bold mb-4 drop-shadow-lg">Welcome to ShopEase</h1>
+    <p class="text-lg mb-6 drop-shadow-sm">Discover the best products with amazing deals!</p>
+    <a href="#products" class="bg-white text-blue-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 shadow-lg">Shop Now</a>
+  </header>
+
+  <!-- Products Section -->
+  <section id="products" class="container mx-auto my-20 px-4">
+    <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">Our Top Products</h2>
+    <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-8">
+
+      <!-- Wireless Headphones -->
+      <div class="bg-white shadow-lg rounded-xl overflow-hidden hover:shadow-2xl transform hover:scale-105 transition duration-300">
+        <img src="data:image/jpeg;base64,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" alt="Wireless Headphones" class="w-full h-52 object-cover">
+        <div class="p-5">
+          <h3 class="font-semibold text-xl mb-2">Wireless Headphones</h3>
+          <p class="text-gray-600 mb-2">$99</p>
+          <button class="addCartBtn bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 w-full mb-2">Add to Cart</button>
+          <p id="desc1" class="hidden text-gray-700 text-sm mb-2">High-quality wireless headphones with noise cancellation and long battery life.</p>
+          <button onclick="toggleDesc('desc1')" class="text-blue-600 hover:underline text-sm">Show Details</button>
+        </div>
+      </div>
+
+      <!-- Laptop -->
+      <div class="bg-white shadow-lg rounded-xl overflow-hidden hover:shadow-2xl transform hover:scale-105 transition duration-300">
+        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=400&q=80" alt="Laptop" class="w-full h-52 object-cover">
+        <div class="p-5">
+          <h3 class="font-semibold text-xl mb-2">Laptop</h3>
+          <p class="text-gray-600 mb-2">$799</p>
+          <button class="addCartBtn bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 w-full mb-2">Add to Cart</button>
+          <p id="desc2" class="hidden text-gray-700 text-sm mb-2">Powerful laptop with fast processor and high-resolution display for work and gaming.</p>
+          <button onclick="toggleDesc('desc2')" class="text-blue-600 hover:underline text-sm">Show Details</button>
+        </div>
+      </div>
+
+      <!-- Smartphone -->
+      <div class="bg-white shadow-lg rounded-xl overflow-hidden hover:shadow-2xl transform hover:scale-105 transition duration-300">
+        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=400&q=80" alt="Smartphone" class="w-full h-52 object-cover">
+        <div class="p-5">
+          <h3 class="font-semibold text-xl mb-2">Smartphone</h3>
+          <p class="text-gray-600 mb-2">$599</p>
+          <button class="addCartBtn bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 w-full mb-2">Add to Cart</button>
+          <p id="desc3" class="hidden text-gray-700 text-sm mb-2">Latest smartphone with stunning camera quality and fast performance.</p>
+          <button onclick="toggleDesc('desc3')" class="text-blue-600 hover:underline text-sm">Show Details</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="container mx-auto my-20 px-4">
+    <h2 class="text-4xl font-bold text-center mb-8 text-gray-800">Contact Us</h2>
+    <form id="contactForm" class="max-w-lg mx-auto bg-white shadow-lg p-8 rounded-xl">
+      <div class="mb-4">
+        <label for="name" class="block mb-1 font-semibold">Name</label>
+        <input type="text" id="name" class="w-full border px-3 py-2 rounded focus:ring-2 focus:ring-blue-400" required>
+      </div>
+      <div class="mb-4">
+        <label for="email" class="block mb-1 font-semibold">Email</label>
+        <input type="email" id="email" class="w-full border px-3 py-2 rounded focus:ring-2 focus:ring-blue-400" required>
+      </div>
+      <button type="submit" class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700 w-full">Submit</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center py-6 bg-gray-100 mt-12">
+    &copy; 2026 ShopEase. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
